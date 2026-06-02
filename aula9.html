@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="saudacao">Olá</p>
+    <button id="mudar">Mudar</button>
+
+    <input type="text" id="digo" placeholder="escreva">
+    <p id="escrevo"></p>
+
+    <img src="https://pemuerj.wordpress.com/wp-content/uploads/2021/04/llull1.png" id="iluminado">
+    <script>
+        document.querySelector('#mudar').addEventListener("click", function(e){
+            document.getElementById("saudacao").textContent = "Tchau";
+        })
+
+        document.querySelector('#digo').addEventListener("input", function(e){
+            console.log(e);
+            document.getElementById("escrevo").textContent = e
+        })
+
+        let transformacao = Document.getElementById("iluminado");
+
+        transformacao.addEventListener(MouseEvent, function(){
+        })
+    </script>
+</body>
+</html>
